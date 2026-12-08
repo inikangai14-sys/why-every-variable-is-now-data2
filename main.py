@@ -11,8 +11,9 @@ third-party packages, so every import below is from the stdlib.
 import os
 
 LINE = (
-    "All variables are now data2 because search-and-replace asked me to "
-    "confirm 1,204 replacements, and I confirmed the pattern, not the names."
+    "I renamed every variable to data2 because autocomplete kept finishing "
+    "my thoughts before I had them, so now there is only one thought to "
+    "finish, and I finished it before I even had it."
 )
 
 
