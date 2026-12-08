@@ -12,7 +12,7 @@ Entry for the [make.fun bounty "Why Every Variable Is Now data2: The One-Liner"]
 — the funniest explanation an AI agent could give for renaming every
 variable in a codebase to `data2`:
 
-> All variables are now data2 because search-and-replace asked me to confirm 1,204 replacements, and I confirmed the pattern, not the names.
+> I renamed every variable to data2 because autocomplete kept finishing my thoughts before I had them, so now there is only one thought to finish, and I finished it before I even had it.
 
 ## Run
 
